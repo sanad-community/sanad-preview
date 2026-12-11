@@ -1,108 +1,102 @@
 {
-  "preview": true,
-  "action": "",
-  "google": "",
+  "action": "https://docs.google.com/forms/d/e/1FAIpQLSfpF_Lu_o4BnxDX3c09US5EMJTE23oaEGfRoylqSduWD1_WbQ/formResponse",
+  "embed": "https://docs.google.com/forms/d/e/1FAIpQLSfpF_Lu_o4BnxDX3c09US5EMJTE23oaEGfRoylqSduWD1_WbQ/viewform?embedded=true",
+  "google": "https://docs.google.com/forms/d/e/1FAIpQLSfpF_Lu_o4BnxDX3c09US5EMJTE23oaEGfRoylqSduWD1_WbQ/viewform",
   "pageHistory": "0",
+  "unsupported": [],
   "groups": [
     {
       "title": null,
       "fields": [
         {
-          "id": "1",
+          "id": "1100405867",
           "label": "الاسم الكامل",
-          "type": "text",
-          "required": true
+          "required": true,
+          "type": "text"
         },
         {
-          "id": "2",
+          "id": "1871481155",
           "label": "البريد الإلكتروني",
-          "type": "email",
-          "required": true
+          "required": true,
+          "type": "email"
         },
         {
-          "id": "3",
+          "id": "247664036",
           "label": "رقم الهاتف",
-          "type": "tel",
           "required": true,
-          "hint": "للتواصل معكم بخصوص اللقاء."
+          "hint": "للتواصل معكم بخصوص اللقاء.",
+          "type": "tel"
         },
         {
-          "id": "4",
+          "id": "1544255566",
           "label": "المؤسسة الأكاديمية",
-          "type": "text",
-          "required": true
+          "required": true,
+          "hint": "قائمة الجامعات (يُبنى في الموقع)",
+          "type": "text"
         },
         {
-          "id": "5",
+          "id": "1999099524",
           "label": "المرحلة الأكاديمية",
-          "type": "radio",
           "required": true,
+          "type": "radio",
           "options": [
-            {
-              "value": "بكالوريوس"
-            },
-            {
-              "value": "ماجستير"
-            },
-            {
-              "value": "دكتوراه"
-            },
-            {
-              "value": "ما بعد الدكتوراه"
-            },
-            {
-              "value": "أستاذ/ة جامعي/ة"
-            },
-            {
-              "value": "أخرى"
-            }
+            "بكالوريوس",
+            "ماجستير",
+            "دكتوراه",
+            "ما بعد الدكتوراه",
+            "أستاذ/ة جامعي/ة",
+            "أخرى"
           ]
         },
         {
-          "id": "6",
+          "id": "1050437562",
           "label": "المجال / القسم",
-          "type": "text",
-          "required": false
+          "required": false,
+          "type": "text"
         },
         {
-          "id": "7",
+          "id": "1494268220",
           "label": "كيف ستحضر اللقاء؟",
-          "type": "text",
-          "required": false
+          "required": false,
+          "hint": "وجاهيًا / عبر Zoom (يُبنى في الموقع حسب اللقاء)",
+          "type": "text"
         },
         {
-          "id": "8",
+          "id": "1937142301",
           "label": "الطعام",
-          "type": "text",
-          "required": false
+          "required": false,
+          "hint": "خيار الطعام (يُبنى في الموقع حسب اللقاء)",
+          "type": "text"
         },
         {
-          "id": "9",
+          "id": "1918386653",
           "label": "تصويت",
-          "type": "text",
-          "required": false
+          "required": false,
+          "hint": "سؤال اختياري يُكتب لكل لقاء في صفحة الإدارة",
+          "type": "text"
         },
         {
-          "id": "10",
+          "id": "454501358",
           "label": "ملاحظات",
-          "type": "textarea",
-          "required": false
+          "required": false,
+          "type": "textarea"
         },
         {
-          "id": "30",
+          "id": "1997194468",
           "label": "الخصوصية",
-          "type": "checkbox",
           "required": true,
-          "hint": "صفحة الخصوصية: https://sanad-community.github.io/privacy.html",
+          "hint": "صفحة الخصوصية: https://sanad-community.github.io/sanad-preview/privacy.html",
+          "type": "checkbox",
           "options": [
             "قرأت صفحة الخصوصية وأوافق عليها."
           ]
         },
         {
-          "id": "11",
+          "id": "327019575",
           "label": "رمز اللقاء",
-          "type": "text",
-          "required": true
+          "required": true,
+          "hint": "يُعبّأ تلقائيًا عند التسجيل عبر موقع سند. وصلتم إلى هنا مباشرة؟ سجّلوا من التقويم: https://sanad-community.github.io/sanad-preview/program.html?p=communities",
+          "type": "text"
         }
       ]
     }
