@@ -1,0 +1,115 @@
+{
+  "audience": [
+    {
+      "ar": "طلاب الماجستير",
+      "en": "Master's students",
+      "he": "סטודנטים לתואר שני"
+    },
+    {
+      "ar": "طلاب الدكتوراه",
+      "en": "PhD students",
+      "he": "דוקטורנטים"
+    },
+    {
+      "ar": "باحثو ما بعد الدكتوراه",
+      "en": "Postdocs",
+      "he": "פוסט־דוקטורנטים"
+    },
+    {
+      "ar": "أعضاء الهيئات التدريسية",
+      "en": "Faculty",
+      "he": "חברי סגל אקדמי"
+    },
+    {
+      "ar": "المهتمون بالدراسات العليا",
+      "en": "Prospective grad students",
+      "he": "מי ששוקלים לימודים מתקדמים"
+    }
+  ],
+  "values": [
+    {
+      "name": {
+        "ar": "الدعم المتبادل",
+        "en": "Mutual support",
+        "he": "תמיכה הדדית"
+      },
+      "text": {
+        "ar": "نساعد بعضنا على تجاوز التحديات الأكاديمية والمهنية.",
+        "en": "Helping each other through academic and professional challenges.",
+        "he": "עוזרים זה לזה להתמודד עם אתגרים אקדמיים ומקצועיים."
+      }
+    },
+    {
+      "name": {
+        "ar": "الانتماء",
+        "en": "Belonging",
+        "he": "שייכות"
+      },
+      "text": {
+        "ar": "علاقات حقيقية بين باحثين قد يشعرون بالعزلة في مؤسساتهم.",
+        "en": "Real connections between researchers who may feel isolated at their institutions.",
+        "he": "קשרים אמיתיים בין חוקרים שעלולים להרגיש בודדים במוסדות שלהם."
+      }
+    },
+    {
+      "name": {
+        "ar": "التعاون",
+        "en": "Collaboration",
+        "he": "שיתוף פעולה"
+      },
+      "text": {
+        "ar": "تبادل المعرفة عبر التخصصات والجامعات.",
+        "en": "Sharing knowledge across disciplines and universities.",
+        "he": "שיתוף ידע בין תחומים ואוניברסיטאות."
+      }
+    },
+    {
+      "name": {
+        "ar": "التمكين",
+        "en": "Empowerment",
+        "he": "העצמה"
+      },
+      "text": {
+        "ar": "مهارات، ثقة، وعلاقات تصنع النجاح.",
+        "en": "Skills, confidence and connections to succeed.",
+        "he": "מיומנויות, ביטחון וקשרים שמובילים להצלחה."
+      }
+    },
+    {
+      "name": {
+        "ar": "التمثيل",
+        "en": "Representation",
+        "he": "ייצוג"
+      },
+      "text": {
+        "ar": "حضور أوضح للباحثات والباحثين العرب في الأكاديميا.",
+        "en": "Greater visibility for Arab researchers in academia.",
+        "he": "נוכחות בולטת יותר של חוקרות וחוקרים ערבים באקדמיה."
+      }
+    },
+    {
+      "name": {
+        "ar": "الإتاحة",
+        "en": "Accessibility",
+        "he": "נגישות"
+      },
+      "text": {
+        "ar": "معلومات، إرشاد، وفرص في متناول الجميع.",
+        "en": "Information, mentorship and opportunities within reach.",
+        "he": "מידע, חניכה והזדמנויות בהישג יד לכולם."
+      }
+    },
+    {
+      "name": {
+        "ar": "التطوّع",
+        "en": "Volunteerism",
+        "he": "התנדבות"
+      },
+      "text": {
+        "ar": "مجتمع مستدام بمسؤولية ومبادرة جماعية.",
+        "en": "A sustainable community built on shared responsibility.",
+        "he": "קהילה בת־קיימא שנבנית על אחריות משותפת."
+      }
+    }
+  ]
+}

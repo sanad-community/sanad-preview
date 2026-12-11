@@ -1,0 +1,26 @@
+{
+  "meetups": [
+    {
+      "university": "معهد وايزمان للعلوم",
+      "date": "2026-12-16",
+      "start": "05:23",
+      "end": "07:23",
+      "description": {
+        "ar": "test"
+      },
+      "mode": "in-person",
+      "place": {
+        "ar": "يحدد لاحقا"
+      },
+      "foodMode": "single",
+      "food": [
+        {
+          "ar": "بيتسا دومينوز",
+          "price": "35"
+        }
+      ],
+      "deadline": "2026-12-15",
+      "open": true
+    }
+  ]
+}

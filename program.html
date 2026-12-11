@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مبادرة | SANAD</title>
+  <meta name="description" content="تعرّفوا على مبادرات مجتمع سند للباحثات والباحثين العرب.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="سند | SANAD">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:title" content="مبادرات سند">
+  <meta property="og:description" content="تعرّفوا على مبادرات مجتمع سند للباحثات والباحثين العرب.">
+  <meta property="og:url" content="https://sanad-community.github.io/programs.html">
+  <meta property="og:image" content="https://sanad-community.github.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="شعار مجتمع سند للباحثات والباحثين">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans+Hebrew:wght@400;500;600&family=Readex+Pro:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/brand/logo-mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply a saved light/dark choice before the page paints; otherwise follow the system setting.
+    try { const t = localStorage.getItem("sanad-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="preview-banner" style="background:#fdf0d5;color:#8a5a00;text-align:center;font-size:.85rem;font-weight:600;padding:6px 16px">نسخة تجريبية للمنسّقين، وليست موقع سند الرسمي · Preview, not the official SANAD site</div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand" aria-label="SANAD">
+        <img class="brand-logo-h" src="images/brand/logo-h-ar.svg" alt="مجتمع سند للباحثات والباحثين — SANAD">
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" class="nav">
+        <a href="index.html#about" data-t="navAbout"></a>
+        <a href="index.html#communities" data-t="navCommunities"></a>
+        <a href="programs.html" aria-current="page" data-t="navPrograms"></a>
+        <a href="members.html" data-t="navMembers"></a>
+        <a href="team.html" data-t="navTeam"></a>
+        <a href="index.html#faq" data-t="navFaq"></a>
+        <a href="#find-us" data-t="navFindUs"></a>
+        <a href="join.html" class="nav-cta" data-t="navJoin"></a>
+        <a href="account.html" class="nav-signin" data-t="navSignIn"></a>
+        <div class="lang-switch" role="group" aria-label="Language"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="page-hero">
+      <div class="wrap">
+        <a class="back-link" href="programs.html" data-t="allPrograms"></a>
+        <div id="programHead"></div>
+      </div>
+    </section>
+
+    <section class="section section-top-0">
+      <div class="wrap" id="programBody"></div>
+    </section>
+
+    <section class="section join">
+      <div class="wrap">
+        <div class="join-card" id="programCta"></div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="wrap">
+        <h2 data-t="otherPrograms"></h2>
+        <div class="cards cards-3" id="otherPrograms"></div>
+      </div>
+    </section>
+
+    <section id="find-us" class="section find-us">
+      <div class="wrap">
+        <h2 data-t="findUsTitle"></h2>
+        <p class="muted" data-t="findUsText"></p>
+        <div class="find-grid" id="findUs"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <img class="footer-logo" src="images/brand/logo-h-ar.svg" alt="مجتمع سند للباحثات والباحثين — SANAD">
+        <p class="muted" data-t="footerTagline"></p>
+        <p class="muted" data-t="footerPartners"></p>
+        <p class="muted"><a href="privacy.html" data-t="footerPrivacy"></a> · <a href="form.html?f=suggestions" data-t="footerSuggest"></a></p>
+      </div>
+      <div class="social" id="social"></div>
+    </div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

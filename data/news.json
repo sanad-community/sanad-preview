@@ -1,0 +1,167 @@
+{
+  "news": [
+    {
+      "icon": "mentor",
+      "tag": {
+        "ar": "سندك",
+        "en": "Sanadak",
+        "he": "Sanadak"
+      },
+      "badge": {
+        "ar": "التسجيل مفتوح",
+        "en": "Registration open",
+        "he": "ההרשמה פתוחה"
+      },
+      "date": {
+        "ar": "",
+        "en": ""
+      },
+      "title": {
+        "ar": "انطلاق «سندك»: الفوج الأول لطلاب الماجستير الجدد",
+        "en": "Sanadak launches: first cohort for new Master's students",
+        "he": "Sanadak יוצאת לדרך: המחזור הראשון לסטודנטים חדשים בתואר שני"
+      },
+      "text": {
+        "ar": "برنامج الإرشاد الأكاديمي الشخصي من مجتمع سند يربط طلاب وطالبات الماجستير الجدد بمرشدين ومرشدات من طلاب الدكتوراه وباحثي ما بعد الدكتوراه.",
+        "en": "SANAD's personal academic mentorship program pairs new Master's students with PhD and postdoc mentors.",
+        "he": "תוכנית החניכה האקדמית האישית של סנד מחברת סטודנטים חדשים בתואר שני עם חונכות וחונכים מקרב הדוקטורנטים והפוסט־דוקטורנטים."
+      },
+      "image": "images/programs/sanadak-poster.jpg",
+      "link": "program.html?p=mentorship",
+      "linkLabel": {
+        "ar": "سجّلوا الآن",
+        "en": "Register now",
+        "he": "הירשמו עכשיו"
+      }
+    },
+    {
+      "icon": "spotlight",
+      "tag": {
+        "ar": "باحث تحت المجهر",
+        "en": "Spotlight",
+        "he": "בזרקור"
+      },
+      "badge": {
+        "ar": "",
+        "en": ""
+      },
+      "date": {
+        "ar": "",
+        "en": ""
+      },
+      "title": {
+        "ar": "حلقات «باحث تحت المجهر» على الموقع",
+        "en": "Watch «Researcher in the Spotlight» on the site",
+        "he": "צפו ב«חוקר/ת בזרקור» באתר"
+      },
+      "text": {
+        "ar": "مقابلات مع باحثات وباحثين عرب، يمكن مشاهدتها مباشرة من موقعنا.",
+        "en": "Interviews with Arab researchers, now playable right on our site.",
+        "he": "ראיונות עם חוקרות וחוקרים ערבים, עכשיו לצפייה ישירות באתר שלנו."
+      },
+      "image": "",
+      "link": "program.html?p=spotlight",
+      "linkLabel": {
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "icon": "community",
+      "tag": {
+        "ar": "مجتمعات محلية",
+        "en": "Communities",
+        "he": "קהילות"
+      },
+      "badge": {
+        "ar": "",
+        "en": ""
+      },
+      "date": {
+        "ar": "",
+        "en": ""
+      },
+      "title": {
+        "ar": "فريق تنظيم محلي جديد في معهد التخنيون",
+        "en": "A new local organizing team at the Technion",
+        "he": "צוות ארגון מקומי חדש בטכניון"
+      },
+      "text": {
+        "ar": "وتوسّع قادم إلى جامعة بن غوريون.",
+        "en": "With an expansion to Ben-Gurion University on the way.",
+        "he": "והתרחבות לאוניברסיטת בן־גוריון בדרך."
+      },
+      "image": "",
+      "link": "program.html?p=communities",
+      "linkLabel": {
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "icon": "growth",
+      "tag": {
+        "ar": "تطوير أكاديمي",
+        "en": "Development",
+        "he": "פיתוח"
+      },
+      "badge": {
+        "ar": "",
+        "en": ""
+      },
+      "date": {
+        "ar": "",
+        "en": ""
+      },
+      "title": {
+        "ar": "ورشة حول الذكاء الاصطناعي في البحث العلمي",
+        "en": "A workshop on AI in research",
+        "he": "סדנה על בינה מלאכותית במחקר"
+      },
+      "text": {
+        "ar": "إلى جانب ندوات حول الدكتوراه.",
+        "en": "Alongside panels about doing a PhD.",
+        "he": "לצד פאנלים על לימודי דוקטורט."
+      },
+      "image": "",
+      "link": "program.html?p=development",
+      "linkLabel": {
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "icon": "directory",
+      "tag": {
+        "ar": "الموقع",
+        "en": "Website",
+        "he": "האתר"
+      },
+      "badge": {
+        "ar": "",
+        "en": ""
+      },
+      "date": {
+        "ar": "نوفمبر 2026",
+        "en": "November 2026",
+        "he": "נובמבר 2026"
+      },
+      "title": {
+        "ar": "موقع سند الجديد",
+        "en": "SANAD's new website",
+        "he": "האתר החדש של סנד"
+      },
+      "text": {
+        "ar": "المبادرات، الفريق، والانضمام: كل ما يخص مجتمع سند في مكان واحد.",
+        "en": "Programs, team and how to join: everything about SANAD in one place.",
+        "he": "יוזמות, צוות ואיך מצטרפים: כל מה שצריך לדעת על סנד במקום אחד."
+      },
+      "image": "",
+      "link": "programs.html",
+      "linkLabel": {
+        "ar": "",
+        "en": ""
+      }
+    }
+  ]
+}

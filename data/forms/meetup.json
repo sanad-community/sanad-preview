@@ -1,0 +1,110 @@
+{
+  "preview": true,
+  "action": "",
+  "google": "",
+  "pageHistory": "0",
+  "groups": [
+    {
+      "title": null,
+      "fields": [
+        {
+          "id": "1",
+          "label": "الاسم الكامل",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "2",
+          "label": "البريد الإلكتروني",
+          "type": "email",
+          "required": true
+        },
+        {
+          "id": "3",
+          "label": "رقم الهاتف",
+          "type": "tel",
+          "required": true,
+          "hint": "للتواصل معكم بخصوص اللقاء."
+        },
+        {
+          "id": "4",
+          "label": "المؤسسة الأكاديمية",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "5",
+          "label": "المرحلة الأكاديمية",
+          "type": "radio",
+          "required": true,
+          "options": [
+            {
+              "value": "بكالوريوس"
+            },
+            {
+              "value": "ماجستير"
+            },
+            {
+              "value": "دكتوراه"
+            },
+            {
+              "value": "ما بعد الدكتوراه"
+            },
+            {
+              "value": "أستاذ/ة جامعي/ة"
+            },
+            {
+              "value": "أخرى"
+            }
+          ]
+        },
+        {
+          "id": "6",
+          "label": "المجال / القسم",
+          "type": "text",
+          "required": false
+        },
+        {
+          "id": "7",
+          "label": "كيف ستحضر اللقاء؟",
+          "type": "text",
+          "required": false
+        },
+        {
+          "id": "8",
+          "label": "الطعام",
+          "type": "text",
+          "required": false
+        },
+        {
+          "id": "9",
+          "label": "تصويت",
+          "type": "text",
+          "required": false
+        },
+        {
+          "id": "10",
+          "label": "ملاحظات",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "id": "30",
+          "label": "الخصوصية",
+          "type": "checkbox",
+          "required": true,
+          "hint": "صفحة الخصوصية: https://sanad-community.github.io/privacy.html",
+          "options": [
+            "قرأت صفحة الخصوصية وأوافق عليها."
+          ]
+        },
+        {
+          "id": "11",
+          "label": "رمز اللقاء",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

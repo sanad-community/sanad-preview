@@ -1,0 +1,758 @@
+{
+  "programs": [
+    {
+      "id": "communities",
+      "icon": "community",
+      "status": "active",
+      "name": {
+        "ar": "المجتمعات المحلية",
+        "en": "Local communities",
+        "he": "קהילות מקומיות"
+      },
+      "text": {
+        "ar": "لقاءات شهرية، أمسيات تعارف، محاضرات ضيوف، ورشات، ونشاطات اجتماعية في كل جامعة.",
+        "en": "Monthly gatherings, networking evenings, invited talks, workshops and social activities at each university.",
+        "he": "מפגשים חודשיים, ערבי היכרות, הרצאות אורח, סדנאות ופעילויות חברתיות בכל אוניברסיטה."
+      },
+      "intro": {
+        "ar": "في كل جامعة يبني سند مجتمعًا محليًا يقوده منسّقون من الطلاب والباحثين. المجتمعات المحلية هي قلب سند: فيها نلتقي، نتعارف، نتعلّم من بعضنا، ونبني علاقات تتجاوز حدود مجموعات البحث. وجميعها مترابطة عبر مجتمع سند.",
+        "en": "At each university, SANAD builds a local community led by student and researcher coordinators. Local communities are the heart of SANAD: where we meet, learn from each other and build connections beyond our research groups. All of them are connected through the SANAD community.",
+        "he": "בכל אוניברסיטה סנד בונה קהילה מקומית בהובלת רכזים מקרב הסטודנטים והחוקרים. הקהילות המקומיות הן הלב של סנד: שם אנחנו נפגשים, מכירים ולומדים זה מזה, ובונים קשרים שחוצים את גבולות קבוצות המחקר. כולן מחוברות דרך קהילת סנד."
+      },
+      "announcements": [],
+      "gallery": [
+        "images/gallery/monthly-meeting-1.jpg",
+        "images/gallery/monthly-meeting-1.jpg",
+        "images/gallery/monthly-meeting-1.jpg",
+        "images/gallery/monthly-meeting-1.jpg"
+      ],
+      "sections": [
+        {
+          "title": {
+            "ar": "ماذا يحدث في المجتمعات المحلية؟",
+            "en": "What happens in local communities?",
+            "he": "מה קורה בקהילות המקומיות?"
+          },
+          "items": [
+            {
+              "ar": "لقاءات شهرية غير رسمية",
+              "en": "Informal monthly gatherings",
+              "he": "מפגשים חודשיים לא רשמיים"
+            },
+            {
+              "ar": "أمسيات تعارف وتشبيك",
+              "en": "Networking evenings",
+              "he": "ערבי היכרות ונטוורקינג"
+            },
+            {
+              "ar": "محاضرات ضيوف لباحثين عرب",
+              "en": "Invited talks by Arab researchers",
+              "he": "הרצאות אורח של חוקרות וחוקרים ערבים"
+            },
+            {
+              "ar": "ورشات علمية، مثل ورشة التخمير في معهد وايزمان",
+              "en": "Scientific workshops, like the fermentation workshop at Weizmann",
+              "he": "סדנאות מדעיות, כמו סדנת התסיסה במכון ויצמן"
+            },
+            {
+              "ar": "نشاطات اجتماعية وثقافية",
+              "en": "Social and cultural activities",
+              "he": "פעילויות חברתיות ותרבותיות"
+            }
+          ]
+        }
+      ],
+      "showCommunities": true,
+      "showVideos": false,
+      "team": "meetups",
+      "cta": "join",
+      "ctaTitle": {
+        "ar": "",
+        "en": ""
+      },
+      "ctaText": {
+        "ar": "",
+        "en": ""
+      },
+      "ctaLink": {
+        "href": "",
+        "label": {
+          "ar": "",
+          "en": ""
+        }
+      }
+    },
+    {
+      "id": "mentorship",
+      "icon": "mentor",
+      "status": "active",
+      "name": {
+        "ar": "سندك — برنامج الإرشاد",
+        "en": "Sanadak — Mentorship",
+        "he": "Sanadak — תוכנית החניכה"
+      },
+      "text": {
+        "ar": "برنامج إرشاد أكاديمي شخصي يربط طلاب الماجستير الجدد بمرشدين من طلاب الدكتوراه وباحثي ما بعد الدكتوراه. التسجيل مفتوح للعام 2026–2027.",
+        "en": "A personal academic mentorship program pairing new Master's students with PhD and postdoc mentors. Registration is open for 2026–2027.",
+        "he": "תוכנית חניכה אקדמית אישית שמחברת סטודנטים חדשים בתואר שני עם חונכים מקרב הדוקטורנטים והפוסט־דוקטורנטים. ההרשמה לשנת 2026–2027 פתוחה."
+      },
+      "intro": {
+        "ar": "«سندك» هو برنامج الإرشاد الأكاديمي الشخصي من مجتمع سند. نربط طلاب وطالبات الماجستير الجدد بمرشدين ومرشدات من مراحل أكاديمية متقدّمة، مثل طلاب الدكتوراه وباحثي ما بعد الدكتوراه، ليشاركوهم تجاربهم وخبراتهم ويكونوا سندًا لهم في بداية مشوارهم الأكاديمي. لأن كل بداية جديدة بحاجة إلى سند.",
+        "en": "Sanadak is SANAD's personal academic mentorship program. We pair new Master's students with mentors at more advanced stages, such as PhD students and postdocs, who share their experience and support them at the start of their academic journey. Because every new beginning needs a sanad.",
+        "he": "Sanadak היא תוכנית החניכה האקדמית האישית של סנד. אנחנו מחברים סטודנטיות וסטודנטים חדשים בתואר שני עם חונכות וחונכים בשלבים מתקדמים יותר, כמו דוקטורנטים ופוסט־דוקטורנטים, שמשתפים מהניסיון שלהם ותומכים בהם בתחילת הדרך האקדמית. כי כל התחלה חדשה צריכה משענת."
+      },
+      "announcements": [
+        {
+          "badge": {
+            "ar": "التسجيل مفتوح",
+            "en": "Registration open",
+            "he": "ההרשמה פתוחה"
+          },
+          "title": {
+            "ar": "انطلق الفوج الأول: طلاب الماجستير الجدد 2026–2027",
+            "en": "First cohort: new Master's students, 2026–2027",
+            "he": "המחזור הראשון: סטודנטים חדשים בתואר שני, 2026–2027"
+          },
+          "text": {
+            "ar": "هل أنت طالب/ة في السنة الأولى من الماجستير للعام الدراسي 2026–2027 في أحد مجالات العلوم، التكنولوجيا، الهندسة، والرياضيات؟ انضم/ي إلى «سندك» واحصل/ي على إرشاد أكاديمي شخصي.",
+            "en": "Are you in the first year of a Master's degree in a STEM field for 2026–2027? Join Sanadak and get personal academic mentoring.",
+            "he": "התחלתם תואר שני באחד מתחומי המדעים, הטכנולוגיה, ההנדסה והמתמטיקה בשנת 2026–2027? הצטרפו ל־Sanadak וקבלו חניכה אקדמית אישית."
+          },
+          "link": "form.html?f=mentee",
+          "label": {
+            "ar": "سجّل/ي الآن",
+            "en": "Register now",
+            "he": "הירשמו עכשיו"
+          },
+          "poster": "images/programs/sanadak-poster.jpg",
+          "embed": ""
+        },
+        {
+          "badge": {
+            "ar": "نبحث عن مرشدين ومرشدات",
+            "en": "Mentors wanted",
+            "he": "דרושים חונכים"
+          },
+          "title": {
+            "ar": "كونوا سندًا للآخرين: انضموا إلى «سندك» كمرشدين",
+            "en": "Be a sanad for others: join Sanadak as a mentor",
+            "he": "היו משענת לאחרים: הצטרפו ל־Sanadak כחונכות וחונכים"
+          },
+          "text": {
+            "ar": "إذا كنتَ/كنتِ طالبًا/ة في السنة الثانية من الماجستير فما فوق في أحد مجالات العلوم، التكنولوجيا، الهندسة، والرياضيات، ولديك رغبة في مرافقة طلاب الماجستير الجدد ومساندتهم في بداية مسيرتهم الأكاديمية — فنحن نبحث عنك!",
+            "en": "If you're a second-year Master's student or beyond in a STEM field and would like to support new Master's students at the start of their academic journey, we're looking for you!",
+            "he": "אם אתם סטודנטים לתואר שני משנה שנייה ומעלה באחד מתחומי המדעים, הטכנולוגיה, ההנדסה והמתמטיקה, ורוצים ללוות סטודנטים חדשים בתואר שני בתחילת הדרך האקדמית שלהם — אנחנו מחפשים אתכם!"
+          },
+          "link": "form.html?f=mentor",
+          "label": {
+            "ar": "أريد أن أكون مرشدًا/ة",
+            "en": "I want to mentor",
+            "he": "אני רוצה לחנוך"
+          },
+          "poster": "images/programs/sanadak-mentors-poster.jpg",
+          "embed": ""
+        }
+      ],
+      "gallery": [],
+      "sections": [
+        {
+          "title": {
+            "ar": "ماذا يقدّم البرنامج؟",
+            "en": "What the program offers",
+            "he": "מה התוכנית מציעה"
+          },
+          "items": [
+            {
+              "ar": "إرشاد أكاديمي شخصي من طلاب وباحثين ذوي خبرة",
+              "en": "Personal academic mentoring from experienced students and researchers",
+              "he": "חניכה אקדמית אישית מסטודנטים וחוקרים מנוסים"
+            },
+            {
+              "ar": "مساعدة في تجاوز تحديات البحث والتأقلم مع الحياة الأكاديمية",
+              "en": "Help with research challenges and adjusting to academic life",
+              "he": "עזרה באתגרי המחקר ובהסתגלות לחיים האקדמיים"
+            },
+            {
+              "ar": "مساحة لطرح الأسئلة، التشاور، والاستفادة من تجارب الآخرين",
+              "en": "A space to ask, consult and learn from others' experience",
+              "he": "מקום לשאול שאלות, להתייעץ וללמוד מהניסיון של אחרים"
+            }
+          ]
+        },
+        {
+          "title": {
+            "ar": "عمّ يمكن أن تسأل؟",
+            "en": "What can you ask about?",
+            "he": "על מה אפשר לשאול?"
+          },
+          "items": [
+            {
+              "ar": "البحث العلمي",
+              "en": "Research",
+              "he": "מחקר"
+            },
+            {
+              "ar": "العلاقة مع المشرف/ة",
+              "en": "Working with your supervisor",
+              "he": "העבודה עם המנחה"
+            },
+            {
+              "ar": "التحديات الأكاديمية",
+              "en": "Academic challenges",
+              "he": "אתגרים אקדמיים"
+            },
+            {
+              "ar": "الخطوات القادمة في المسيرة الأكاديمية",
+              "en": "Your next academic steps",
+              "he": "הצעדים האקדמיים הבאים"
+            }
+          ]
+        },
+        {
+          "title": {
+            "ar": "لمن البرنامج؟",
+            "en": "Who is it for?",
+            "he": "למי התוכנית מיועדת?"
+          },
+          "items": [
+            {
+              "ar": "الطلاب والطالبات العرب الذين بدأوا الماجستير في العام الدراسي 2026–2027",
+              "en": "Arab students who started a Master's degree in 2026–2027",
+              "he": "סטודנטים ערבים שהתחילו תואר שני בשנת 2026–2027"
+            },
+            {
+              "ar": "في مجالات العلوم، التكنولوجيا، الهندسة، والرياضيات (STEM)",
+              "en": "In science, technology, engineering and mathematics (STEM)",
+              "he": "בתחומי המדעים, הטכנולוגיה, ההנדסה והמתמטיקה (STEM)"
+            }
+          ]
+        },
+        {
+          "title": {
+            "ar": "مسارات نخطّط لها لاحقًا",
+            "en": "Tracks we plan to add",
+            "he": "מסלולים שאנחנו מתכננים להוסיף"
+          },
+          "items": [
+            {
+              "ar": "طلاب ألقاب متقدّمة يرشدون طلاب البكالوريوس المعنيّين بالماجستير",
+              "en": "Advanced-degree students mentoring undergraduates interested in a Master's degree",
+              "he": "סטודנטים לתארים מתקדמים שחונכים סטודנטים לתואר ראשון שמתעניינים בתואר שני"
+            },
+            {
+              "ar": "باحثو ما بعد الدكتوراه يرشدون طلاب دكتوراه مهتمين بما بعد الدكتوراه",
+              "en": "Postdocs mentoring PhD students interested in postdoctoral positions",
+              "he": "פוסט־דוקטורנטים שחונכים דוקטורנטים שמתעניינים בפוסט־דוקטורט"
+            },
+            {
+              "ar": "أعضاء هيئة تدريسية يرشدون باحثين يستعدّون لمسيرة أكاديمية",
+              "en": "Faculty mentoring researchers preparing for academic careers",
+              "he": "חברי סגל שחונכים חוקרים שמתכוננים לקריירה אקדמית"
+            }
+          ]
+        }
+      ],
+      "showCommunities": false,
+      "showVideos": false,
+      "team": "mentorship",
+      "cta": "join",
+      "ctaTitle": {
+        "ar": "لأن كل بداية جديدة بحاجة إلى سند",
+        "en": "Because every new beginning needs a sanad",
+        "he": "כי כל התחלה חדשה צריכה משענת"
+      },
+      "ctaText": {
+        "ar": "التسجيل للفوج الأول من «سندك» مفتوح الآن لطلاب الماجستير الجدد.",
+        "en": "Registration for Sanadak's first cohort is open now for new Master's students.",
+        "he": "ההרשמה למחזור הראשון של Sanadak פתוחה עכשיו לסטודנטים חדשים בתואר שני."
+      },
+      "ctaLink": {
+        "href": "form.html?f=mentee",
+        "label": {
+          "ar": "سجّل/ي في «سندك»",
+          "en": "Register for Sanadak",
+          "he": "הרשמה ל־Sanadak"
+        }
+      }
+    },
+    {
+      "id": "spotlight",
+      "icon": "spotlight",
+      "status": "active",
+      "name": {
+        "ar": "باحث تحت المجهر",
+        "en": "Researcher in the Spotlight",
+        "he": "חוקר/ת בזרקור"
+      },
+      "text": {
+        "ar": "مقابلات ومحتوى يسلّط الضوء على باحثات وباحثين عرب، إنجازاتهم، ومسيرتهم، لإلهام الأجيال القادمة.",
+        "en": "Interviews and stories highlighting Arab researchers, their achievements and journeys, to inspire the next generation.",
+        "he": "ראיונות ותוכן שמציגים חוקרות וחוקרים ערבים, את ההישגים ואת הדרך שלהם, כדי לתת השראה לדור הבא."
+      },
+      "intro": {
+        "ar": "مبادرة تسلّط الضوء على باحثات وباحثين عرب: إنجازاتهم العلمية، تجاربهم الأكاديمية، ومسيرتهم الشخصية — لزيادة حضور العلماء العرب وإلهام الأجيال القادمة.",
+        "en": "An initiative highlighting Arab researchers: their scientific achievements, academic experiences and personal journeys, to increase the visibility of Arab scientists and inspire the next generation.",
+        "he": "יוזמה שמציגה חוקרות וחוקרים ערבים: ההישגים המדעיים, הניסיון האקדמי והדרך האישית שלהם — כדי להגביר את הנוכחות של מדענים ערבים ולתת השראה לדור הבא."
+      },
+      "announcements": [],
+      "gallery": [],
+      "sections": [],
+      "showCommunities": false,
+      "showVideos": true,
+      "team": "",
+      "cta": "contact",
+      "ctaTitle": {
+        "ar": "تعرفون باحثًا أو باحثة يستحقون الضوء؟",
+        "en": "Know a researcher who deserves the spotlight?",
+        "he": "מכירים חוקר או חוקרת שראויים לזרקור?"
+      },
+      "ctaText": {
+        "ar": "راسلونا واقترحوا اسمًا لمقابلة قادمة.",
+        "en": "Get in touch and suggest someone for a future interview.",
+        "he": "צרו קשר והציעו מישהו לראיון עתידי."
+      },
+      "ctaLink": {
+        "href": "",
+        "label": {
+          "ar": "",
+          "en": ""
+        }
+      }
+    },
+    {
+      "id": "development",
+      "icon": "growth",
+      "status": "active",
+      "name": {
+        "ar": "التطوير الأكاديمي والمهني",
+        "en": "Academic & professional development",
+        "he": "פיתוח אקדמי ומקצועי"
+      },
+      "text": {
+        "ar": "ندوات حول الدكتوراه وورشات عملية، مثل استخدام أدوات الذكاء الاصطناعي في البحث العلمي، ترافق الباحثات والباحثين في كل مرحلة.",
+        "en": "PhD panels and hands-on workshops, such as using AI tools in research, for every stage of an academic path.",
+        "he": "פאנלים על דוקטורט וסדנאות מעשיות, כמו שימוש בכלי בינה מלאכותית במחקר, לכל שלב בדרך האקדמית."
+      },
+      "intro": {
+        "ar": "ننظّم ونخطّط فعاليات تعليمية ترافق الباحثات والباحثين في كل مرحلة من مسيرتهم الأكاديمية، من التفكير بالدراسات العليا وحتى التقديم لوظائف أكاديمية.",
+        "en": "We organize and plan educational events for every stage of an academic path, from considering graduate school to applying for faculty positions.",
+        "he": "אנחנו מארגנים ומתכננים אירועים לימודיים שמלווים חוקרות וחוקרים בכל שלב בדרך האקדמית, מהמחשבה על לימודים מתקדמים ועד הגשת מועמדות למשרות אקדמיות."
+      },
+      "announcements": [],
+      "gallery": [],
+      "sections": [
+        {
+          "title": {
+            "ar": "ما قمنا به",
+            "en": "What we've done",
+            "he": "מה עשינו"
+          },
+          "items": [
+            {
+              "ar": "ورشة حول استخدام أدوات الذكاء الاصطناعي في البحث العلمي",
+              "en": "A workshop on using AI tools in research",
+              "he": "סדנה על שימוש בכלי בינה מלאכותית במחקר"
+            },
+            {
+              "ar": "ندوات حول الدكتوراه",
+              "en": "Panels about doing a PhD",
+              "he": "פאנלים על לימודי דוקטורט"
+            }
+          ]
+        },
+        {
+          "title": {
+            "ar": "ما نخطّط له",
+            "en": "What we're planning",
+            "he": "מה אנחנו מתכננים"
+          },
+          "items": [
+            {
+              "ar": "ندوات حول الماجستير وما بعد الدكتوراه",
+              "en": "Panels on Master's studies and postdocs",
+              "he": "פאנלים על תואר שני ופוסט־דוקטורט"
+            },
+            {
+              "ar": "سوق العمل الأكاديمي والتقديم لوظائف هيئة تدريسية",
+              "en": "The academic job market and faculty applications",
+              "he": "שוק העבודה האקדמי והגשת מועמדות לסגל"
+            },
+            {
+              "ar": "كتابة السيرة الذاتية",
+              "en": "CV writing",
+              "he": "כתיבת קורות חיים"
+            },
+            {
+              "ar": "عرض الأبحاث والتواصل العلمي",
+              "en": "Presenting and communicating research",
+              "he": "הצגת מחקר והנגשתו"
+            },
+            {
+              "ar": "جلسات يعرض فيها الباحثون أبحاثهم ويعرّفون بأنفسهم",
+              "en": "Sessions where researchers present their work and introduce themselves",
+              "he": "מפגשים שבהם חוקרים מציגים את עבודתם ואת עצמם"
+            }
+          ]
+        }
+      ],
+      "showCommunities": false,
+      "showVideos": false,
+      "team": "",
+      "cta": "join",
+      "ctaTitle": {
+        "ar": "",
+        "en": ""
+      },
+      "ctaText": {
+        "ar": "",
+        "en": ""
+      },
+      "ctaLink": {
+        "href": "",
+        "label": {
+          "ar": "",
+          "en": ""
+        }
+      }
+    },
+    {
+      "id": "partnerships",
+      "icon": "handshake",
+      "status": "active",
+      "name": {
+        "ar": "الشراكات والتواصل",
+        "en": "Partnerships & outreach",
+        "he": "שותפויות וקשרי חוץ"
+      },
+      "text": {
+        "ar": "شراكات مع مؤسسات أكاديمية وتعليمية ومبادرات مجتمعية، لسدّ الفجوة بين البكالوريوس، البحث، والمسيرة الأكاديمية.",
+        "en": "Partnerships with academic and educational institutions and community initiatives, bridging undergraduate studies, research and academic careers.",
+        "he": "שותפויות עם מוסדות אקדמיים וחינוכיים ועם יוזמות קהילתיות, כדי לגשר בין התואר הראשון, המחקר והקריירה האקדמית."
+      },
+      "intro": {
+        "ar": "نسعى إلى شراكات مع مؤسسات أكاديمية وتعليمية، باحثين، ومبادرات مجتمعية، لنسدّ الفجوة بين البكالوريوس، البحث العلمي، والمسيرة الأكاديمية، ونزيد الوعي بالفرص المتاحة.",
+        "en": "We seek partnerships with academic and educational institutions, researchers and community initiatives, to bridge the gap between undergraduate studies, research and academic careers, and raise awareness of available opportunities.",
+        "he": "אנחנו מחפשים שותפויות עם מוסדות אקדמיים וחינוכיים, חוקרים ויוזמות קהילתיות, כדי לגשר על הפער בין התואר הראשון, המחקר המדעי והקריירה האקדמית, ולהגביר את המודעות להזדמנויות הקיימות."
+      },
+      "announcements": [],
+      "gallery": [],
+      "sections": [
+        {
+          "title": {
+            "ar": "مع من نتعاون؟",
+            "en": "Who we work with",
+            "he": "עם מי אנחנו עובדים"
+          },
+          "items": [
+            {
+              "ar": "مؤسسات أكاديمية",
+              "en": "Academic institutions",
+              "he": "מוסדות אקדמיים"
+            },
+            {
+              "ar": "منظمات تعليمية",
+              "en": "Educational organizations",
+              "he": "ארגונים חינוכיים"
+            },
+            {
+              "ar": "باحثات وباحثون",
+              "en": "Researchers",
+              "he": "חוקרות וחוקרים"
+            },
+            {
+              "ar": "مبادرات مجتمعية",
+              "en": "Community initiatives",
+              "he": "יוזמות קהילתיות"
+            }
+          ]
+        }
+      ],
+      "showCommunities": false,
+      "showVideos": false,
+      "team": "",
+      "cta": "contact",
+      "ctaTitle": {
+        "ar": "مهتمون بالشراكة؟",
+        "en": "Interested in partnering?",
+        "he": "מעוניינים בשיתוף פעולה?"
+      },
+      "ctaText": {
+        "ar": "يسعدنا التواصل مع مؤسسات ومبادرات تشاركنا الرؤية.",
+        "en": "We'd love to hear from institutions and initiatives that share our vision.",
+        "he": "נשמח לשמוע ממוסדות ויוזמות שחולקים את החזון שלנו."
+      },
+      "ctaLink": {
+        "href": "",
+        "label": {
+          "ar": "",
+          "en": ""
+        }
+      }
+    },
+    {
+      "id": "networking",
+      "icon": "network",
+      "status": "forming",
+      "name": {
+        "ar": "ملتقيات سند",
+        "en": "SANAD Gatherings",
+        "he": "כנסי סנד"
+      },
+      "text": {
+        "ar": "نخطّط للقاءات تجمع أعضاء سند من كل الجامعات، ولحدث سنوي كبير يجمع المجتمع كلّه: ملتقى سند السنوي.",
+        "en": "We plan gatherings that bring SANAD members together from every university, and a big yearly event for the whole community: the SANAD Annual Gathering.",
+        "he": "אנחנו מתכננים מפגשים שמפגישים את חברי סנד מכל האוניברסיטאות, ואירוע שנתי גדול לכל הקהילה: הכנס השנתי של סנד."
+      },
+      "intro": {
+        "ar": "نخطّط للقاءات قطرية تجمع أعضاء سند من كل الجامعات والتخصصات، للتعارف، تبادل الخبرات، وبناء شبكة مهنية داعمة، ولحدث سنوي كبير يجمع المجتمع كلّه: ملتقى سند السنوي.",
+        "en": "We plan nationwide gatherings that bring SANAD members together from every university and field, to meet, share experience and build a supportive professional network, and a big yearly event for the whole community: the SANAD Annual Gathering.",
+        "he": "אנחנו מתכננים מפגשים ארציים שמפגישים את חברי סנד מכל האוניברסיטאות והתחומים, להיכרות, לשיתוף ניסיון ולבניית רשת מקצועית תומכת, ואירוע שנתי גדול לכל הקהילה: הכנס השנתי של סנד."
+      },
+      "announcements": [],
+      "gallery": [],
+      "sections": [
+        {
+          "title": {
+            "ar": "ما نخطّط له",
+            "en": "What we plan",
+            "he": "מה אנחנו מתכננים"
+          },
+          "items": [
+            {
+              "ar": "ملتقى سند السنوي: الحدث الأكبر لمجتمع سند",
+              "en": "The SANAD Annual Gathering: the community's biggest event",
+              "he": "הכנס השנתי של סנד: האירוע הגדול ביותר של הקהילה"
+            },
+            {
+              "ar": "لقاءات قطرية تجمع أعضاء سند من كل الجامعات",
+              "en": "Nationwide gatherings for SANAD members from every university",
+              "he": "מפגשים ארציים לחברי סנד מכל האוניברסיטאות"
+            },
+            {
+              "ar": "ربط بين باحثات وباحثين ذوي اهتمامات بحثية مشتركة",
+              "en": "Connecting researchers with shared research interests",
+              "he": "חיבור בין חוקרות וחוקרים עם תחומי עניין משותפים"
+            },
+            {
+              "ar": "فرص للقاء علماء عرب ذوي خبرة",
+              "en": "Opportunities to meet established Arab scientists",
+              "he": "הזדמנויות לפגוש מדענים ערבים מנוסים"
+            }
+          ]
+        }
+      ],
+      "showCommunities": false,
+      "showVideos": false,
+      "team": "networking",
+      "cta": "join",
+      "ctaTitle": {
+        "ar": "",
+        "en": ""
+      },
+      "ctaText": {
+        "ar": "",
+        "en": ""
+      },
+      "ctaLink": {
+        "href": "",
+        "label": {
+          "ar": "",
+          "en": ""
+        }
+      }
+    },
+    {
+      "id": "postdocs",
+      "icon": "globe",
+      "status": "forming",
+      "name": {
+        "ar": "مجتمع باحثي ما بعد الدكتوراه العرب",
+        "en": "Arab Postdocs Community",
+        "he": "קהילת הפוסט־דוקטורנטים הערבים"
+      },
+      "text": {
+        "ar": "مساحة تجمع باحثات وباحثي ما بعد الدكتوراه العرب في البلاد وحول العالم، لتبادل الخبرات ودعم بعضهم في هذه المرحلة.",
+        "en": "A space bringing together Arab postdocs in Israel and around the world, to share experience and support each other through this stage.",
+        "he": "מרחב שמפגיש פוסט־דוקטורנטיות ופוסט־דוקטורנטים ערבים בארץ וברחבי העולם, כדי לשתף ניסיון ולתמוך זה בזה בשלב הזה."
+      },
+      "intro": {
+        "ar": "مرحلة ما بعد الدكتوراه مرحلة مهمة، لكنها كثيرًا ما تكون مرحلة وحيدة: مختبر جديد، بلد جديد أحيانًا، وضغط البحث عن وظيفة دائمة. نعمل على بناء مجتمع لباحثات وباحثي ما بعد الدكتوراه العرب، في البلاد وخارجها، يجدون فيه من يفهم هذه المرحلة ويدعمهم فيها.",
+        "en": "The postdoc years matter, but they can be lonely: a new lab, sometimes a new country, and the pressure of finding a permanent position. We are building a community for Arab postdocs, in Israel and abroad, where they find people who understand this stage and support them through it.",
+        "he": "שנות הפוסט־דוקטורט חשובות, אבל לא פעם הן בודדות: מעבדה חדשה, לפעמים מדינה חדשה, והלחץ למצוא משרה קבועה. אנחנו בונים קהילה לפוסט־דוקטורנטיות ולפוסט־דוקטורנטים ערבים, בארץ ובחו״ל, שבה ימצאו מי שמבינים את השלב הזה ותומכים בהם לאורכו."
+      },
+      "announcements": [],
+      "gallery": [],
+      "sections": [
+        {
+          "title": {
+            "ar": "ما نخطّط له",
+            "en": "What we plan",
+            "he": "מה אנחנו מתכננים"
+          },
+          "items": [
+            {
+              "ar": "لقاءات شهرية عبر الإنترنت، بمواعيد تناسب فروق التوقيت",
+              "en": "Monthly online meetups, scheduled to work across time zones",
+              "he": "מפגשים חודשיים אונליין, בשעות שמתאימות לאזורי זמן שונים"
+            },
+            {
+              "ar": "تبادل خبرات حول اختيار المختبر، المنح، والانتقال إلى بلد جديد",
+              "en": "Sharing experience on choosing a lab, fellowships and moving to a new country",
+              "he": "שיתוף ניסיון בבחירת מעבדה, במלגות ובמעבר למדינה חדשה"
+            },
+            {
+              "ar": "الاستعداد لسوق العمل الأكاديمي والتقديم لوظائف في البلاد وخارجها",
+              "en": "Preparing for the academic job market and applying for positions in Israel and abroad",
+              "he": "הכנה לשוק העבודה האקדמי והגשת מועמדות למשרות בארץ ובחו״ל"
+            },
+            {
+              "ar": "ربط باحثي ما بعد الدكتوراه بطلاب الدكتوراه المقبلين على هذه المرحلة",
+              "en": "Connecting postdocs with PhD students heading toward this stage",
+              "he": "חיבור בין פוסט־דוקטורנטים לדוקטורנטים שמתקרבים לשלב הזה"
+            }
+          ]
+        },
+        {
+          "title": {
+            "ar": "لمن؟",
+            "en": "Who is it for?",
+            "he": "למי זה מיועד?"
+          },
+          "items": [
+            {
+              "ar": "باحثات وباحثو ما بعد الدكتوراه العرب في البلاد",
+              "en": "Arab postdocs in Israel",
+              "he": "פוסט־דוקטורנטים ערבים בארץ"
+            },
+            {
+              "ar": "باحثات وباحثو ما بعد الدكتوراه العرب خارج البلاد",
+              "en": "Arab postdocs abroad",
+              "he": "פוסט־דוקטורנטים ערבים בחו״ל"
+            },
+            {
+              "ar": "طلاب الدكتوراه في سنواتهم الأخيرة",
+              "en": "PhD students in their final years",
+              "he": "דוקטורנטים בשנים האחרונות של הדוקטורט"
+            }
+          ]
+        }
+      ],
+      "showCommunities": false,
+      "showVideos": false,
+      "team": "postdocs",
+      "cta": "join",
+      "ctaTitle": {
+        "ar": "",
+        "en": "",
+        "he": ""
+      },
+      "ctaText": {
+        "ar": "",
+        "en": "",
+        "he": ""
+      },
+      "ctaLink": {
+        "href": "",
+        "label": {
+          "ar": "",
+          "en": "",
+          "he": ""
+        }
+      }
+    },
+    {
+      "id": "directory",
+      "icon": "directory",
+      "status": "active",
+      "name": {
+        "ar": "دليل أعضاء سند",
+        "en": "SANAD member directory",
+        "he": "מדריך חברי סנד"
+      },
+      "text": {
+        "ar": "قاعدة بيانات لأعضاء المجتمع، يمكن البحث فيها حسب المجال، الجامعة، أو المرحلة الأكاديمية، لإيجاد شركاء للتعاون ومن يمكن الاستشارة معهم.",
+        "en": "A searchable database of community members, by field, university or academic stage, to find collaborators and people to consult.",
+        "he": "מאגר של חברי הקהילה, עם חיפוש לפי תחום, אוניברסיטה או שלב אקדמי, כדי למצוא שותפים לשיתוף פעולה ואנשים להתייעץ איתם."
+      },
+      "intro": {
+        "ar": "دليل أعضاء مجتمع سند: صفحة تعريفية قصيرة لكل عضو وعضوة، يمكن البحث فيها حسب المجال، الجامعة، أو المرحلة الأكاديمية. هدفه أن يسهّل على الباحثات والباحثين العثور على بعضهم البعض، للتعاون، للاستشارة، أو لتبادل التجارب.",
+        "en": "The SANAD member directory: a short profile for each member, searchable by field, university or academic stage. It makes it easy for researchers to find each other, to collaborate, ask for advice or share experiences.",
+        "he": "מדריך חברי סנד: פרופיל קצר לכל חבר וחברה, עם חיפוש לפי תחום, אוניברסיטה או שלב אקדמי. המטרה היא להקל על חוקרות וחוקרים למצוא זה את זה — לשיתוף פעולה, להתייעצות או לשיתוף ניסיון."
+      },
+      "announcements": [],
+      "gallery": [],
+      "sections": [
+        {
+          "title": {
+            "ar": "ما الفكرة؟",
+            "en": "The idea",
+            "he": "הרעיון"
+          },
+          "items": [
+            {
+              "ar": "صفحة تعريفية لكل عضو/ة: الجامعة، المرحلة الأكاديمية، المجال، والاهتمامات البحثية",
+              "en": "A profile for each member: university, academic stage, field and research interests",
+              "he": "פרופיל לכל חבר/ה: אוניברסיטה, שלב אקדמי, תחום ותחומי עניין מחקריים"
+            },
+            {
+              "ar": "بحث حسب المجال، الجامعة، أو المرحلة الأكاديمية",
+              "en": "Search by field, university or academic stage",
+              "he": "חיפוש לפי תחום, אוניברסיטה או שלב אקדמי"
+            },
+            {
+              "ar": "إيجاد شركاء للتعاون، مرشدين، ومن مرّ بتجربة مشابهة",
+              "en": "Find collaborators, mentors and people who've been through a similar path",
+              "he": "למצוא שותפים לשיתוף פעולה, חונכים ומי שעברו דרך דומה"
+            }
+          ]
+        },
+        {
+          "title": {
+            "ar": "الخصوصية",
+            "en": "Privacy",
+            "he": "פרטיות"
+          },
+          "items": [
+            {
+              "ar": "الانضمام إلى الدليل اختياري",
+              "en": "Joining the directory is optional",
+              "he": "ההצטרפות למדריך היא בחירה"
+            },
+            {
+              "ar": "كل عضو/ة يقرّر ما يظهر في صفحته/ا",
+              "en": "Each member decides what appears on their profile",
+              "he": "כל חבר/ה מחליטים מה יופיע בפרופיל שלהם"
+            },
+            {
+              "ar": "يراجع فريق سند كل ملف قبل أن يظهر في الدليل",
+              "en": "The SANAD team reviews every profile before it appears in the directory",
+              "he": "צוות סנד בודק כל פרופיל לפני שהוא מופיע במדריך"
+            }
+          ]
+        }
+      ],
+      "showCommunities": false,
+      "showVideos": false,
+      "team": "",
+      "cta": "join",
+      "ctaTitle": {
+        "ar": "أضيفوا ملفكم إلى الدليل",
+        "en": "Add your profile",
+        "he": "הוסיפו את הפרופיל שלכם"
+      },
+      "ctaText": {
+        "ar": "ادخلوا ببريدكم الإلكتروني، اكتبوا ملفكم، وقرّروا ما يظهر فيه.",
+        "en": "Sign in with your email, write your profile and decide what appears in it.",
+        "he": "היכנסו עם האימייל, כתבו את הפרופיל והחליטו מה יופיע בו."
+      },
+      "ctaLink": {
+        "href": "account.html",
+        "label": {
+          "ar": "أضيفوا ملفكم",
+          "en": "Add your profile",
+          "he": "הוסיפו פרופיל"
+        }
+      }
+    }
+  ]
+}

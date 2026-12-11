@@ -1,0 +1,219 @@
+{
+ "faq": [
+  {
+   "q": {
+    "ar": "من يمكنه الانضمام إلى سند؟",
+    "en": "Who can join SANAD?",
+    "he": "מי יכול להצטרף לסנד?"
+   },
+   "a": {
+    "ar": "طلاب وطالبات الماجستير والدكتوراه، باحثو ما بعد الدكتوراه، وأعضاء الهيئات التدريسية العرب في الجامعات والمؤسسات البحثية في البلاد، وكذلك من يفكّرون بالتوجّه إلى الدراسات العليا.",
+    "en": "Arab Master's and PhD students, postdocs and faculty at universities and research institutions in Israel, as well as anyone considering graduate studies.",
+    "he": "סטודנטיות וסטודנטים ערבים לתואר שני ולדוקטורט, פוסט־דוקטורנטים וחברי סגל אקדמי באוניברסיטאות ובמוסדות המחקר בארץ, וגם מי ששוקלים ללמוד לתארים מתקדמים."
+   },
+   "link": {
+    "href": "",
+    "label": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  },
+  {
+   "q": {
+    "ar": "ما المجالات التي يغطّيها سند؟",
+    "en": "Which fields does SANAD cover?",
+    "he": "באילו תחומים סנד עוסקת?"
+   },
+   "a": {
+    "ar": "يغطّي سند جميع مجالات العلوم والتكنولوجيا: علوم الحاسوب، الرياضيات، الفيزياء، الكيمياء، الأحياء، الطب، الهندسة، والمجالات القريبة منها.",
+    "en": "SANAD covers all STEM fields: computer science, mathematics, physics, chemistry, biology, medicine, engineering and related areas.",
+    "he": "סנד עוסקת בכל תחומי המדע והטכנולוגיה: מדעי המחשב, מתמטיקה, פיזיקה, כימיה, ביולוגיה, רפואה, הנדסה ותחומים קרובים."
+   },
+   "link": {
+    "href": "",
+    "label": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  },
+  {
+   "q": {
+    "ar": "أنا طالب/ة بكالوريوس، هل يمكنني الانضمام؟",
+    "en": "I'm an undergraduate. Can I join?",
+    "he": "אני סטודנט/ית לתואר ראשון. אפשר להצטרף?"
+   },
+   "a": {
+    "ar": "نعم، إن كنت تفكّر بالدراسات العليا أو بمسيرة بحثية. من أهدافنا سدّ الفجوة بين البكالوريوس والبحث العلمي، وستجد في سند من يجيب عن أسئلتك.",
+    "en": "Yes, if you're considering graduate studies or a research career. Bridging the gap between undergraduate studies and research is one of our goals, and you'll find people happy to answer your questions.",
+    "he": "כן, אם את/ה שוקל/ת לימודים מתקדמים או קריירה במחקר. אחת המטרות שלנו היא לגשר על הפער בין התואר הראשון למחקר, ובסנד תמצאו מי שישמחו לענות על השאלות שלכם."
+   },
+   "link": {
+    "href": "",
+    "label": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا يحدث بعد أن أملأ نموذج التسجيل؟",
+    "en": "What happens after I fill in the sign-up form?",
+    "he": "מה קורה אחרי שממלאים את טופס ההרשמה?"
+   },
+   "a": {
+    "ar": "نضيفك إلى مجتمع سند على واتساب، حيث نعلن عن الفعاليات، نتواصل، ونتشارك الفرص، ونعرّفك على مجتمع جامعتك المحلي إن وُجد.",
+    "en": "We add you to the SANAD WhatsApp community, where we announce events, talk and share opportunities, and connect you with your university's local community if there is one.",
+    "he": "נוסיף אתכם לקהילת סנד בוואטסאפ, שבה אנחנו מפרסמים אירועים, מתכתבים ומשתפים הזדמנויות, ונחבר אתכם לקהילה המקומית באוניברסיטה שלכם, אם יש כזו."
+   },
+   "link": {
+    "href": "joinForm",
+    "label": {
+     "ar": "سجّلوا في المجتمع",
+     "en": "Sign up to join",
+     "he": "הירשמו לקהילה"
+    }
+   }
+  },
+  {
+   "q": {
+    "ar": "هل الانضمام مجاني؟",
+    "en": "Is it free to join?",
+    "he": "ההצטרפות בחינם?"
+   },
+   "a": {
+    "ar": "نعم. سند مجتمع تطوّعي يقوده الطلاب، والانضمام إليه مجاني.",
+    "en": "Yes. SANAD is a volunteer, student-led community, and joining is free.",
+    "he": "כן. סנד היא קהילה התנדבותית בהובלת סטודנטים, וההצטרפות אליה בחינם."
+   },
+   "link": {
+    "href": "",
+    "label": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  },
+  {
+   "q": {
+    "ar": "جامعتي ليست في القائمة، ماذا أفعل؟",
+    "en": "My university isn't listed. What can I do?",
+    "he": "האוניברסיטה שלי לא ברשימה. מה עושים?"
+   },
+   "a": {
+    "ar": "انضموا إلينا على أي حال! سند يتوسّع باستمرار، وإن كنتم مهتمين ببناء مجتمع محلي في جامعتكم فتواصلوا معنا وسنساعدكم في البداية.",
+    "en": "Join anyway! SANAD keeps growing, and if you'd like to build a local community at your university, get in touch and we'll help you get started.",
+    "he": "הצטרפו בכל זאת! סנד כל הזמן גדלה, ואם תרצו לבנות קהילה מקומית באוניברסיטה שלכם, צרו קשר ונעזור לכם להתחיל."
+   },
+   "link": {
+    "href": "",
+    "label": {
+     "ar": "",
+     "en": ""
+    }
+   }
+  },
+  {
+   "q": {
+    "ar": "كيف أتطوّع في سند؟",
+    "en": "How can I volunteer?",
+    "he": "איך אפשר להתנדב?"
+   },
+   "a": {
+    "ar": "نموذج التطوّع متاح داخل مجتمع سند على واتساب. سجّلوا في المجتمع أولًا، ثم اختاروا الفريق الذي يناسبكم: التواصل الاجتماعي، اللقاءات الشهرية أو الإرشاد الأكاديمي.",
+    "en": "The volunteer form is shared in the SANAD WhatsApp community. Sign up first, then pick the team that suits you: social media, monthly meetups or academic mentoring.",
+    "he": "טופס ההתנדבות זמין בקהילת סנד בוואטסאפ. הירשמו קודם, ואז בחרו את הצוות שמתאים לכם: רשתות חברתיות, מפגשים חודשיים או חניכה אקדמית."
+   },
+   "link": {
+    "href": "team.html",
+    "label": {
+     "ar": "تعرّفوا على الفرق",
+     "en": "Meet the teams",
+     "he": "הכירו את הצוותים"
+    }
+   }
+  },
+  {
+   "q": {
+    "ar": "كيف أقترح باحثًا أو باحثة لـ«باحث تحت المجهر»؟",
+    "en": "How do I suggest someone for «Researcher in the Spotlight»?",
+    "he": "איך מציעים מישהו ל«חוקר/ת בזרקור»?"
+   },
+   "a": {
+    "ar": "راسلونا على إنستغرام أو بالبريد الإلكتروني، وأخبرونا عن الباحث/ة ولماذا تستحق قصتهم أن تُروى.",
+    "en": "Message us on Instagram or by email, and tell us about the researcher and why their story deserves to be told.",
+    "he": "כתבו לנו באינסטגרם או במייל, וספרו לנו על החוקר/ת ולמה הסיפור שלהם ראוי להיות מסופר."
+   },
+   "link": {
+    "href": "program.html?p=spotlight",
+    "label": {
+     "ar": "باحث تحت المجهر",
+     "en": "Researcher in the Spotlight",
+     "he": "חוקר/ת בזרקור"
+    }
+   }
+  },
+  {
+   "q": {
+    "ar": "نحن مؤسسة أو مبادرة ونريد التعاون مع سند",
+    "en": "We're an institution or initiative and want to work with SANAD",
+    "he": "אנחנו מוסד או יוזמה ורוצים לעבוד עם סנד"
+   },
+   "a": {
+    "ar": "يسعدنا ذلك! نسعى إلى بناء شراكات مع مؤسسات أكاديمية وتعليمية ومبادرات مجتمعية. راسلونا بالبريد الإلكتروني.",
+    "en": "We'd love that! We build partnerships with academic and educational institutions and community initiatives. Email us to start the conversation.",
+    "he": "נשמח מאוד! אנחנו בונים שותפויות עם מוסדות אקדמיים וחינוכיים ועם יוזמות קהילתיות. כתבו לנו במייל כדי להתחיל את השיחה."
+   },
+   "link": {
+    "href": "program.html?p=partnerships",
+    "label": {
+     "ar": "الشراكات والتواصل",
+     "en": "Partnerships & outreach",
+     "he": "שותפויות וקשרי חוץ"
+    }
+   }
+  },
+  {
+   "q": {
+    "ar": "كيف يمكنني دعم سند؟",
+    "en": "How can I support SANAD?",
+    "he": "איך אפשר לתמוך בסנד?"
+   },
+   "a": {
+    "ar": "شكرًا على رغبتكم! يمكنكم دعمنا برعاية لقاء (ضيافة أو قاعة)، بمشاركة خبرتكم، أو بالتطوّع. اكتبوا لنا في نموذج الاقتراحات وسنتواصل معكم.",
+    "en": "Thank you for wanting to help! You can sponsor a meetup (food or a venue), share your experience, or volunteer. Write to us through the suggestions form and we'll get in touch.",
+    "he": "תודה על הרצון לעזור! אפשר לחסות מפגש (כיבוד או אולם), לשתף מהניסיון שלכם או להתנדב. כתבו לנו בטופס ההצעות ונחזור אליכם."
+   },
+   "link": {
+    "href": "form.html?f=suggestions",
+    "label": {
+     "ar": "أرسلوا لنا رسالة",
+     "en": "Send us a message",
+     "he": "שלחו לנו הודעה"
+    }
+   }
+  },
+  {
+   "q": {
+    "ar": "عندي فكرة أو اقتراح لسند",
+    "en": "I have an idea or suggestion for SANAD",
+    "he": "יש לי רעיון או הצעה לסנד"
+   },
+   "a": {
+    "ar": "يسعدنا سماعها! أرسلوها في نموذج الاقتراحات. الاسم ووسائل التواصل اختيارية.",
+    "en": "We'd love to hear it! Send it through the suggestions form. Your name and contact details are optional.",
+    "he": "נשמח לשמוע! שלחו אותו בטופס ההצעות. השם ופרטי הקשר אינם חובה."
+   },
+   "link": {
+    "href": "form.html?f=suggestions",
+    "label": {
+     "ar": "أرسلوا لنا رسالة",
+     "en": "Send us a message",
+     "he": "שלחו לנו הודעה"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "preview": true,
+ "action": "",
+ "google": "",
+ "pageHistory": "0",
+ "kicker": {
+  "ar": "اقتراحات وتواصل",
+  "en": "Ideas & feedback",
+  "he": "הצעות ופניות"
+ },
+ "title": {
+  "ar": "عندكم فكرة أو اقتراح لسند؟",
+  "en": "Have an idea or suggestion for SANAD?",
+  "he": "יש לכם רעיון או הצעה לסנד?"
+ },
+ "intro": {
+  "ar": "اكتبوا لنا اقتراحًا، ملاحظة، رغبة في دعم سند، أو فكرة للتعاون. نقرأ كل رسالة. الاسم ووسائل التواصل اختيارية: اتركوها إن أردتم أن نردّ عليكم.",
+  "en": "Send us a suggestion, a comment, an offer to support SANAD, or an idea for working together. We read every message. Your name and contact details are optional: leave them if you'd like a reply.",
+  "he": "כתבו לנו הצעה, הערה, רצון לתמוך בסנד או רעיון לשיתוף פעולה. אנחנו קוראים כל הודעה. השם ופרטי הקשר אינם חובה: השאירו אותם אם תרצו שנחזור אליכם."
+ },
+ "done": {
+  "ar": "وصلتنا رسالتك، شكرًا! 🌿",
+  "en": "We've got your message, thank you! 🌿",
+  "he": "ההודעה שלכם התקבלה, תודה! 🌿"
+ },
+ "groups": [
+  {
+   "id": "message",
+   "title": {
+    "ar": "رسالتكم",
+    "en": "Your message",
+    "he": "ההודעה שלכם"
+   },
+   "fields": [
+    {
+     "id": "kind",
+     "label": "نوع الرسالة",
+     "en": "What is it about?",
+     "he": "במה מדובר?",
+     "type": "radio",
+     "required": true,
+     "options": [
+      {
+       "value": "اقتراح أو فكرة",
+       "en": "A suggestion or idea",
+       "he": "הצעה או רעיון"
+      },
+      {
+       "value": "ملاحظة على شيء موجود",
+       "en": "Feedback on something that exists",
+       "he": "הערה על משהו קיים"
+      },
+      {
+       "value": "أريد دعم سند أو رعاية لقاء",
+       "en": "I'd like to support SANAD or sponsor a meetup",
+       "he": "אני רוצה לתמוך בסנד או לחסות מפגש"
+      },
+      {
+       "value": "تعاون مع مؤسسة أو مبادرة",
+       "en": "A partnership with an institution or initiative",
+       "he": "שיתוף פעולה עם מוסד או יוזמה"
+      }
+     ]
+    },
+    {
+     "id": "text",
+     "label": "الرسالة",
+     "en": "Message",
+     "he": "ההודעה",
+     "type": "textarea",
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "contact",
+   "title": {
+    "ar": "التواصل (اختياري)",
+    "en": "Contact (optional)",
+    "he": "פרטי קשר (לא חובה)"
+   },
+   "fields": [
+    {
+     "id": "name",
+     "label": "الاسم",
+     "en": "Name",
+     "he": "שם",
+     "type": "text",
+     "required": false
+    },
+    {
+     "id": "email",
+     "label": "البريد الإلكتروني",
+     "en": "Email",
+     "he": "אימייל",
+     "type": "email",
+     "required": false
+    },
+    {
+     "id": "phone",
+     "label": "رقم الهاتف",
+     "en": "Phone number",
+     "he": "מספר טלפון",
+     "type": "tel",
+     "required": false
+    },
+    {
+     "id": "privacy",
+     "label": "الخصوصية",
+     "type": "checkbox",
+     "required": true,
+     "hint": "صفحة الخصوصية: https://sanad-community.github.io/privacy.html",
+     "options": [
+      "قرأت صفحة الخصوصية وأوافق عليها."
+     ]
+    }
+   ]
+  }
+ ]
+}

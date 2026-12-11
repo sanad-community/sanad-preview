@@ -1,0 +1,18 @@
+{
+  "meetupDefaults": [
+    {
+      "university": "الجامعة العبرية في القدس"
+    },
+    {
+      "university": "جامعة تل أبيب"
+    },
+    {
+      "university": "معهد التخنيون"
+    },
+    {
+      "university": "معهد وايزمان للعلوم",
+      "mode": "hybrid",
+      "entryPermit": true
+    }
+  ]
+}
